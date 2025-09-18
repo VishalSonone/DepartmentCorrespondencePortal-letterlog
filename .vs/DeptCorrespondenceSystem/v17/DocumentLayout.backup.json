@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|c:\\users\\91937\\source\\repos\\deptcorrespondencesystem\\deptcorrespondencesystem\\services\\smtpemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|solutionrelative:deptcorrespondencesystem\\services\\smtpemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|c:\\users\\91937\\source\\repos\\deptcorrespondencesystem\\deptcorrespondencesystem\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|solutionrelative:deptcorrespondencesystem\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|c:\\users\\91937\\source\\repos\\deptcorrespondencesystem\\deptcorrespondencesystem\\models\\lettersequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|solutionrelative:deptcorrespondencesystem\\models\\lettersequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|c:\\users\\91937\\source\\repos\\deptcorrespondencesystem\\deptcorrespondencesystem\\services\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|solutionrelative:deptcorrespondencesystem\\services\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|c:\\users\\91937\\source\\repos\\deptcorrespondencesystem\\deptcorrespondencesystem\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|solutionrelative:deptcorrespondencesystem\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|c:\\users\\91937\\source\\repos\\deptcorrespondencesystem\\deptcorrespondencesystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|solutionrelative:deptcorrespondencesystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|c:\\users\\91937\\source\\repos\\deptcorrespondencesystem\\deptcorrespondencesystem\\services\\inwardletterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|solutionrelative:deptcorrespondencesystem\\services\\inwardletterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|c:\\users\\91937\\source\\repos\\deptcorrespondencesystem\\deptcorrespondencesystem\\repositories\\lettersequencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4A5FC16-D79B-49CA-95F7-382242B13AF2}|DeptCorrespondenceSystem\\DeptCorrespondenceSystem.csproj|solutionrelative:deptcorrespondencesystem\\repositories\\lettersequencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "DeptCorrespondenceSystem\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "DeptCorrespondenceSystem\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:17:16.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "DeptCorrespondenceSystem\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "DeptCorrespondenceSystem\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:17:15.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "DeptCorrespondenceSystem\\Services\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "DeptCorrespondenceSystem\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:17:07.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SmtpEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Services\\SmtpEmailService.cs",
+              "RelativeDocumentMoniker": "DeptCorrespondenceSystem\\Services\\SmtpEmailService.cs",
+              "ToolTip": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Services\\SmtpEmailService.cs",
+              "RelativeToolTip": "DeptCorrespondenceSystem\\Services\\SmtpEmailService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:09:05.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Services\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "DeptCorrespondenceSystem\\Services\\EmailSettings.cs",
+              "ToolTip": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Services\\EmailSettings.cs",
+              "RelativeToolTip": "DeptCorrespondenceSystem\\Services\\EmailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:09:02.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LetterSequence.cs",
+              "DocumentMoniker": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Models\\LetterSequence.cs",
+              "RelativeDocumentMoniker": "DeptCorrespondenceSystem\\Models\\LetterSequence.cs",
+              "ToolTip": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Models\\LetterSequence.cs",
+              "RelativeToolTip": "DeptCorrespondenceSystem\\Models\\LetterSequence.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T08:32:18.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LetterSequenceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Repositories\\LetterSequenceRepository.cs",
+              "RelativeDocumentMoniker": "DeptCorrespondenceSystem\\Repositories\\LetterSequenceRepository.cs",
+              "ToolTip": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Repositories\\LetterSequenceRepository.cs",
+              "RelativeToolTip": "DeptCorrespondenceSystem\\Repositories\\LetterSequenceRepository.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T08:28:41.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InwardLetterService.cs",
+              "DocumentMoniker": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Services\\InwardLetterService.cs",
+              "RelativeDocumentMoniker": "DeptCorrespondenceSystem\\Services\\InwardLetterService.cs",
+              "ToolTip": "C:\\Users\\91937\\source\\repos\\DeptCorrespondenceSystem\\DeptCorrespondenceSystem\\Services\\InwardLetterService.cs",
+              "RelativeToolTip": "DeptCorrespondenceSystem\\Services\\InwardLetterService.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowDwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T08:26:54.147Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

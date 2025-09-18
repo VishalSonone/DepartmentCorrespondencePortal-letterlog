@@ -1,0 +1,6 @@
+@DeptCorrespondenceSystem_HostAddress = http://localhost:5188
+
+GET {{DeptCorrespondenceSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
